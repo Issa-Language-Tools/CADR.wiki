@@ -4,4 +4,4 @@ This project is aimed at building a well formatted and comprehensive Arabic dict
 
 ## Table of Contents
 
-TBD.
+- [Arabic Word Forms Planning](https://github.com/Issa-Language-Tools/CADR/wiki/Arabic-Word-Forms)
