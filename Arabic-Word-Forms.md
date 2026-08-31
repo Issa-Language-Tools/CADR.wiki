@@ -19,3 +19,17 @@ Arabic text is more complex to store and search than raw integers so for searchi
 
 - Relations table built to describe the relationship of different words to each other
 Words are derivable by many other words beyond simply sharing a root, this relationship will be described in a separate table. We will use the unique row id to in place reference what word is derived by another word. For example, حفار is derivable from حفر and then حفارة is derived from حفار. These mappings will be stored separately to the dictionary table.
+
+### Do and the Do'ers 
+
+(change name to be linguistic)
+
+Words that look like فعالة and فعال have a interesting relationship of being the action - and the one that does the action. This can be done to a lot of verbs - see the example.
+
+**Example 1:** حلاقة is haircut; بدي حلاقة (I need a haircut) and the person that does the حلاقة is حلاق (the barber etc).
+
+This comes from the verb حَلَقَ which means "to shave / cut"
+
+**Example 2:** حفارة is excavation / digging or can be a machine that digs and حفار is the person that digs / carves.
+
+This comes from the verb حَفَرَ which means "to dig / excavate"
